@@ -42,21 +42,30 @@ There are two plugin-specific activity settings, both of which are self explanat
 
 ![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/03/activity_settings.jpg)
 
+### Activity completion
+If comments are enabled, you can specify the number of comments a student must add in order for this activity to be considered complete:
+
+![Screen grab showing gallery specific completion criteria](https://ianwild.co.uk/wp-content/uploads/2022/03/completion_criteria-2.jpg)
+
 ## Submitting a 3D model
 mod_wavefront comes with three sample models, found in the /samples folder:
 1. Human skeleton
 2. Greek vase
 3. Covid-19 genomic structure
 
-Users with the mod/wavefront:submit cpability will see the Add new model button. Click on this to submit a new model:
+Users with the mod/wavefront:submit capability will see the Add new model button. Click on this to submit a new model:
 
-Provide a description for the model. This is required. This text can be used to caption the model (next setting).
-Specify the model's caption position. Three settings are available: Top, Bottom, and Hide. 
-Upload the Wavefront files. You can upload the files as a ZIP or individually. If you choose to upload as a ZIP the files are automatically expanded.
-Configure the model stage settings. Stage settings include width, height, and background color. Background color is specified as a hexadecimal triplet in RRGGBB format.
-Configure the view camera settings. These settings allow you to manipulate the viewing camera's [viewing frustrum](https://en.wikipedia.org/wiki/Viewing_frustum). For a detailed explanation please see the three.js [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera). The default settings will suffice for the sample models.
+1. Provide a description for the model. This is required. This text can be used to caption the model (next setting).
+2. Specify the model's caption position. Three settings are available: Top, Bottom, and Hide. 
+3. Upload the Wavefront files. You can upload the files as a ZIP or individually. If you choose to upload as a ZIP the files are automatically expanded.
+4. Configure the model stage settings. Stage settings include width, height, and background color. Background color is specified as a hexadecimal triplet in RRGGBB format.
+5. Configure the view camera settings. These settings allow you to manipulate the viewing camera's [viewing frustrum](https://en.wikipedia.org/wiki/Viewing_frustum). For a detailed explanation please see the three.js [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera). The default settings will suffice for the sample models.
+6. Enable Augmented Reality (AR) view:
 
-Once configured, the model can be viewed:
+### A note on Augmented Reality support
+The WebXR Device API is used to implement AR support but please note that this is only available in secure contexts with compatible browsers. Please see [WebXR Device API browser compatibility](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API#browser_compatibility) for details.
+
+Once configured, press the _Save changes_ button to view the model:
 
 ![Screen grab showing the SARS-Cov-2 sample model displayed in a gallery](https://ianwild.co.uk/wp-content/uploads/2022/03/model_view.jpg)
 
