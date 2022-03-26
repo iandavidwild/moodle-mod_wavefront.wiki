@@ -37,3 +37,4 @@ Note: a user's interaction with the activity is restricted by the capabilities a
 
 ## Gallery comments
 
+# Security considerations
