@@ -31,7 +31,7 @@ Configuring a Wavefront activity is a two stage process:
 
 Note: a user's interaction with the activity is restricted by the capabilities assigned to their role.
 
-## Configuring the Wavefront Gallery
+## Configuring a Wavefront Gallery
 
 ## Submitting a 3D model
 
