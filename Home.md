@@ -79,3 +79,4 @@ A gallery can contain multiple models (with or without individual captions):
 If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
 
 # Security considerations
+This plugin allows students to upload files to Moodle. If this applies to you please ensure you have adequate antivirus and rootkit protection software running on your server. Model files are served to the browser "as is" before being rendered there.
