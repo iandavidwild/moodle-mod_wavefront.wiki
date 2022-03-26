@@ -1,5 +1,5 @@
 # Welcome to the moodle-mod_wavefront wiki!
-mod_wavefront is a Moodle activity that allows learners to upload and view 3D models in a gallery. It supports [Wavefront .OBJ geometry definition file format](https://en.wikipedia.org/wiki/Wavefront_.obj_file){:target="_blank"} models, which can be uploaded together with .MTL material textures. This module started life as a fork of the <a target="_blank" href="https://moodle.org/plugins/mod_lightboxgallery">Lightbox Gallery</a> plugin.
+mod_wavefront is a Moodle activity that allows learners to upload and view 3D models in a gallery. It supports [Wavefront .OBJ geometry definition file format](https://en.wikipedia.org/wiki/Wavefront_.obj_file) models, which can be uploaded together with .MTL material textures. This module started life as a fork of the [Lightbox Gallery](https://moodle.org/plugins/mod_lightboxgallery) plugin.
 
 ## Moodle
 Moodle is a virtual learning environment (VLE) or course management system (CMS) - a free open source software package designed to help educators create effective online courses based on sound pedagogical principles. You can read more about Moodle by visiting (https://moodle.org)[https://moodle.org]
