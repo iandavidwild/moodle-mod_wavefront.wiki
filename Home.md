@@ -85,4 +85,4 @@ If your device does not support augmented reality then the button will display _
 If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
 
 # Security considerations
-This plugin allows students to upload files to Moodle. If this applies to you please ensure you have adequate antivirus and rootkit protection software running on your server. Model files are served to the browser "as is" before being rendered there.
+Potentially this plugin allows students to upload files to Moodle. If this applies to you please ensure you have adequate antivirus and rootkit protection software running on your server. Model files are served to the browser "as is" before being rendered there.
