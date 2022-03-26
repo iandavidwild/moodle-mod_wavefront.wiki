@@ -4,7 +4,7 @@ mod_wavefront is a Moodle activity that allows learners to upload and view 3D mo
 This module started life as a fork of the [Lightbox Gallery](https://moodle.org/plugins/mod_lightboxgallery) plugin.
 
 ## Moodle
-Moodle is a virtual learning environment (VLE) or course management system (CMS) - a free open source software package designed to help educators create effective online courses based on sound pedagogical principles. You can read more about Moodle by visiting (https://moodle.org)[https://moodle.org]
+Moodle is a virtual learning environment (VLE) or course management system (CMS) - a free open source software package designed to help educators create effective online courses based on sound pedagogical principles. You can read more about Moodle by visiting <a href="https://moodle.org">https://moodle.org</a>
 
 # Installing the plugin
 This module can be installed as a ZIP file from the _Install plugins_ page. There are no additional steps required.
