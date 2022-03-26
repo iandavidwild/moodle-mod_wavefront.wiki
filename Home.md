@@ -79,7 +79,7 @@ A _View in AR_ button is shown beneath each model that has augmented reality vie
 
 ![Picture of a skeleton shown on a mobile device in augmented reality](https://ianwild.co.uk/wp-content/uploads/2022/03/skeleton_AR-scaled.jpg)
 
-If your device does not support augmented reality then the button text is updated accordingly.
+If your device does not support augmented reality then the button will display _AR NOT SUPPORTED_.
 
 ## Gallery comments
 If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
