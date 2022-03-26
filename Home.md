@@ -60,7 +60,9 @@ Users with the mod/wavefront:submit capability will see the Add new model button
 3. Upload the Wavefront files. You can upload the files as a ZIP or individually. If you choose to upload as a ZIP the files are automatically expanded.
 4. Configure the model stage settings. Stage settings include width, height, and background color. Background color is specified as a hexadecimal triplet in RRGGBB format.
 5. Configure the view camera settings. These settings allow you to manipulate the viewing camera's [viewing frustrum](https://en.wikipedia.org/wiki/Viewing_frustum). For a detailed explanation please see the three.js [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera). The default settings will suffice for the sample models.
-6. Enable Augmented Reality (AR) view:
+6. If required, enable Augmented Reality (AR) view:
+
+![Screen grab showing augmented reality settings](https://ianwild.co.uk/wp-content/uploads/2022/03/ar_settings.jpg)
 
 ### A note on Augmented Reality support
 The WebXR Device API is used to implement AR support but please note that this is only available in secure contexts with compatible browsers. Please see [WebXR Device API browser compatibility](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API#browser_compatibility) for details.
