@@ -1,5 +1,7 @@
 # Welcome to the moodle-mod_wavefront wiki!
-mod_wavefront is a Moodle activity that allows learners to upload and view 3D models in a gallery. It supports [Wavefront .OBJ geometry definition file format](https://en.wikipedia.org/wiki/Wavefront_.obj_file) models, which can be uploaded together with .MTL material textures. This module started life as a fork of the [Lightbox Gallery](https://moodle.org/plugins/mod_lightboxgallery) plugin.
+mod_wavefront is a Moodle activity that allows learners to upload and view 3D models in a gallery. It supports [Wavefront .OBJ geometry definition file format](https://en.wikipedia.org/wiki/Wavefront_.obj_file) models, which can be uploaded together with .MTL material textures. The excellent [three.js](https://threejs.org/) library is used to render models. For anyone interested in 3D rendering, including AR and VR, please do check out the three.js docs.
+
+This module started life as a fork of the [Lightbox Gallery](https://moodle.org/plugins/mod_lightboxgallery) plugin.
 
 ## Moodle
 Moodle is a virtual learning environment (VLE) or course management system (CMS) - a free open source software package designed to help educators create effective online courses based on sound pedagogical principles. You can read more about Moodle by visiting (https://moodle.org)[https://moodle.org]
@@ -35,12 +37,32 @@ Note: a user's interaction with the activity is restricted by the capabilities a
 
 ## Configuring a Wavefront Gallery
 There are two plugin-specific activity settings, both of which are self explanatory and found under the _Advanced_ heading:
-1. Allow comments - If _Yes_ then comments are allowed. However, note a user's ability to add a comment is dependent on them having the mod/wavefront:addcomment capability.
-2. Make public - If _Yes_ then the gallery is visible to site visitors without them having to log in to Moodle.
+1. **Allow comments** - If _Yes_ then comments are allowed. However, note a user's ability to add a comment is dependent on them having the mod/wavefront:addcomment capability.
+2. **Make public** - If _Yes_ then the gallery is visible to site visitors without them having to log in to Moodle.
 
 ![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/03/activity_settings.jpg)
 
 ## Submitting a 3D model
+mod_wavefront comes with three sample models, found in the /samples folder:
+1. Human skeleton
+2. Greek vase
+3. Covid-19 genomic structure
+
+Users with the mod/wavefront:submit cpability will see the Add new model button. Click on this to submit a new model:
+
+Provide a description for the model. This is required. This text can be used to caption the model (next setting).
+Specify the model's caption position. Three settings are available: Top, Bottom, and Hide. 
+Upload the Wavefront files. You can upload the files as a ZIP or individually. If you choose to upload as a ZIP the files are automatically expanded.
+Configure the model stage settings. Stage settings include width, height, and background color. Background color is specified as a hexadecimal triplet in RRGGBB format.
+Configure the view camera settings. These settings allow you to manipulate the viewing camera's [viewing frustrum](https://en.wikipedia.org/wiki/Viewing_frustum). For a detailed explanation please see the three.js [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera). The default settings will suffice for the sample models.
+
+Once configured, the model can be viewed:
+
+![Screen grab showing the SARS-Cov-2 sample model displayed in a gallery](https://ianwild.co.uk/wp-content/uploads/2022/03/model_view.jpg)
+
+A gallery can contain multiple models:
+
+![Screen grab showing all three plugin samples added to a Wavefront gallery](https://ianwild.co.uk/wp-content/uploads/2022/03/sample_gallery.jpg)
 
 ## Gallery comments
 
