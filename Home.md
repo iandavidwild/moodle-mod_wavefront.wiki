@@ -17,12 +17,12 @@ This plugin does not require any site level configuration. However, you will nee
 
 ## Roles and capabilities
 The following capabilities are defined:
-* mod/wavefront:addinstance - Can add a new wavefront activity
-* mod/wavefront:addcomment - Can add a comment on a gallery
-* mod/wavefront:delete - Can delete a model
-* mod/wavefront:edit - Can edit a model
-* mod/wavefront:submit - Can submit a model to a gallery
-* mod/wavefront:viewcomments - Can view the comments added to a gallery
+* **mod/wavefront:addinstance** - Can add a new wavefront activity
+* **mod/wavefront:addcomment** - Can add a comment on a gallery
+* **mod/wavefront:delete** - Can delete a model
+* **mod/wavefront:edit** - Can edit a model
+* **mod/wavefront:submit** - Can submit a model to a gallery
+* **mod/wavefront:viewcomments** - Can view the comments added to a gallery
 
 # Wavefront activity settings
 Configuring a Wavefront activity is a two stage process:
