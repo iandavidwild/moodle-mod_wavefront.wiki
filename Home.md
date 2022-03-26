@@ -75,6 +75,12 @@ A gallery can contain multiple models (with or without individual captions):
 
 ![Screen grab showing all three plugin samples added to a Wavefront gallery](https://ianwild.co.uk/wp-content/uploads/2022/03/sample_gallery.jpg)
 
+A _View in AR_ button is shown beneath each model that has augmented reality viewing enabled. Press this button to open a new viewing tab. Press the _START AR_ button at the bottom of the screen, bring a flat surface into view, and wait until a white reticle appears. The reticle indicates where the model will appear. When you are happy with the position of the reticle press your device's screen and wait for the model to load:
+
+![Picture of a skeleton shown on a mobile device in augmented reality](https://ianwild.co.uk/wp-content/uploads/2022/03/skeleton_AR-scaled.jpg)
+
+If your device does not support augmented reality then the button text is updated accordingly.
+
 ## Gallery comments
 If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
 
