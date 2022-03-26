@@ -24,6 +24,8 @@ The following capabilities are defined:
 * **mod/wavefront:submit** - Can submit a model to a gallery
 * **mod/wavefront:viewcomments** - Can view the comments added to a gallery
 
+![Screen grab showing filtered activity specific capabilities](https://ianwild.co.uk/wp-content/uploads/2022/03/permissions.jpg)
+
 # Wavefront activity settings
 Configuring a Wavefront activity is a two stage process:
 1. The course developer adds an instance of the Wavefront activity to the course. Beyond the usual Moodle activity settings (e.g. activity completion requirements or associated competencies), a course developer can choose to allow gallery comments and whether to make a gallery publicly available.
@@ -32,6 +34,11 @@ Configuring a Wavefront activity is a two stage process:
 Note: a user's interaction with the activity is restricted by the capabilities assigned to their role.
 
 ## Configuring a Wavefront Gallery
+There are two plugin-specific activity settings, both of which are self explanatory and found under the _Advanced_ heading:
+1. Allow comments - If _Yes_ then comments are allowed. However, note a user's ability to add a comment is dependent on them having the mod/wavefront:addcomment capability.
+2. Make public - If _Yes_ then the gallery is visible to site visitors without them having to log in to Moodle.
+
+![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/03/activity_settings.jpg)
 
 ## Submitting a 3D model
 
