@@ -12,7 +12,7 @@ This module can be installed as a ZIP file from the _Install plugins_ page. Ther
 Note: if you want to install the plugin as a ZIP file, Moodle expects a single folder in the root named _wavefront_ (i.e. not the repo name moodle-mod_wavefront). If you want to download the source to a Moodle server you should copy it to /path/to/moodle/mod/wavefront.
 
 ## Dependences
-mod_wavefront does not depend on any other plugins. You will, however, need a device capabable of running [WebGL](https://en.wikipedia.org/wiki/WebGL).
+mod_wavefront does not depend on any other plugins. You will, however, need to be viewing the Wavefront gallery on a device capabable of running [WebGL](https://en.wikipedia.org/wiki/WebGL). WebGL is widely supported by modern browsers. However its availability can be dependent on other factors like the GPU supporting it.
 
 # Site administration settings
 This plugin does not require any site level configuration. However, you will need to confirm that your users have the required capabilities in order to interact with the plugin in the desired way.
