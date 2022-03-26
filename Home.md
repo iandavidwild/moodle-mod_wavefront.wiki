@@ -65,6 +65,6 @@ A gallery can contain multiple models (with or without individual captions):
 ![Screen grab showing all three plugin samples added to a Wavefront gallery](https://ianwild.co.uk/wp-content/uploads/2022/03/sample_gallery.jpg)
 
 ## Gallery comments
-If permitted, a viewer can add a comment to the gallery using the _Add a comment_ link.
+If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
 
 # Security considerations
