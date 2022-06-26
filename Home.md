@@ -23,10 +23,11 @@ The following capabilities are defined:
 * **mod/wavefront:addcomment** - Can add a comment on a gallery
 * **mod/wavefront:delete** - Can delete a model
 * **mod/wavefront:edit** - Can edit a model
+* **mod/wavefront:embed** - Can view a model embed code. **Note:** filter_wavefront will need to be installed and enabled.
 * **mod/wavefront:submit** - Can submit a model to a gallery
 * **mod/wavefront:viewcomments** - Can view the comments added to a gallery
 
-![Screen grab showing filtered activity specific capabilities](https://ianwild.co.uk/wp-content/uploads/2022/03/permissions.jpg)
+![Screen grab showing filtered activity specific capabilities](https://ianwild.co.uk/wp-content/uploads/2022/06/permissions.jpg)
 
 # Wavefront activity settings
 Configuring a Wavefront activity is a two stage process:
