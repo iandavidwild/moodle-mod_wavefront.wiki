@@ -23,7 +23,7 @@ The following capabilities are defined:
 * **mod/wavefront:addcomment** - Can add a comment on a gallery
 * **mod/wavefront:delete** - Can delete a model
 * **mod/wavefront:edit** - Can edit a model
-* **mod/wavefront:embed** - Can view a model embed code. See Using embed codes.
+* **mod/wavefront:embed** - Can view a model embed code. See [Using embed codes](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#using-embed-codes).
 * **mod/wavefront:submit** - Can submit a model to a gallery
 * **mod/wavefront:viewcomments** - Can view the comments added to a gallery
 
