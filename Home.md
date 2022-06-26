@@ -23,7 +23,7 @@ The following capabilities are defined:
 * **mod/wavefront:addcomment** - Can add a comment on a gallery
 * **mod/wavefront:delete** - Can delete a model
 * **mod/wavefront:edit** - Can edit a model
-* **mod/wavefront:embed** - Can view a model embed code. **Note:** filter_wavefront will need to be installed and enabled.
+* **mod/wavefront:embed** - Can view a model embed code. See Using embed codes.
 * **mod/wavefront:submit** - Can submit a model to a gallery
 * **mod/wavefront:viewcomments** - Can view the comments added to a gallery
 
@@ -84,6 +84,8 @@ If your device does not support augmented reality then the button will display _
 
 ## Gallery comments
 If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
+
+# Using embed codes
 
 # Security considerations
 Potentially this plugin allows students to upload files to Moodle. If this applies to you please ensure you have adequate antivirus and rootkit protection software running on your server. Model files are served to the browser "as is" before being rendered there.
