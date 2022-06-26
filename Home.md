@@ -86,6 +86,13 @@ If your device does not support augmented reality then the button will display _
 If permitted, a viewer can add a comment to the gallery using the _Add comment_ link.
 
 ## Using embed codes
+Embed codes will be displayed beneath each model when all of the following conditions are met:
+1. Your role has the _mod/wavefront:embed_ capability.
+2. The _filter_wavefront_ plugin is installed **and** enabled.
+
+![Screen grab showing a wavefront model shortcode](https://ianwild.co.uk/wp-content/uploads/2022/06/shortcode.jpg)
+
+For detailed instructions on how to use an embed code please visit [https://github.com/iandavidwild/moodle-filter_wavefront/wiki/Home](https://github.com/iandavidwild/moodle-filter_wavefront/wiki/Home).
 
 # Security considerations
 Potentially this plugin allows students to upload files to Moodle. If this applies to you please ensure you have adequate antivirus and rootkit protection software running on your server. Model files are served to the browser "as is" before being rendered there.
