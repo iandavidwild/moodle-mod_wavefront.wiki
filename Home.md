@@ -1,6 +1,8 @@
 # Welcome to the moodle-mod_wavefront wiki!
 mod_wavefront is a Moodle activity that allows learners to upload and view 3D models in a gallery. It supports [Wavefront .OBJ geometry definition file format](https://en.wikipedia.org/wiki/Wavefront_.obj_file) models, which can be uploaded together with .MTL material textures. The excellent [three.js](https://threejs.org/) library is used to render models. For anyone interested in 3D rendering, including AR and VR, please do check out the three.js docs.
 
+By using "embed codes" (a.k.a. "shortcodes") you can render a 3D model anywhere in Moodle that supports filtering. To allow this feature you will need to install and enable the Wavefront filter plugin. See [https://github.com/iandavidwild/moodle-filter_wavefront](https://github.com/iandavidwild/moodle-filter_wavefront) for details.
+
 This module began life as a fork of the [Lightbox Gallery](https://moodle.org/plugins/mod_lightboxgallery) plugin.
 
 ## Moodle
