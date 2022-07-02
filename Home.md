@@ -42,7 +42,7 @@ Configuring a Wavefront activity is a two stage process:
 There is only one plugin-specific activity setting, which is found under the _Advanced_ heading:
 1. **Allow comments** - If _Yes_ then comments are allowed. However, note a user's ability to add a comment is dependent on them having the mod/wavefront:addcomment capability.
 
-**Note:** older versions of the plugin also had a second 'Make public' setting, which was inherited from the Lightbox Gallery plugin. This has been removed due to security concerns. Use [https://docs.moodle.org/400/en/Guest_access](guest access) to create public galleries.
+**Note:** older versions of the plugin also had a second 'Make public' setting, which was inherited from the Lightbox Gallery plugin. This has been removed due to security concerns. Use [guest access](https://docs.moodle.org/400/en/Guest_access) to create public galleries.
 
 ![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/07/activity_settings.jpg)
 
