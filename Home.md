@@ -42,7 +42,7 @@ Note: a user's interaction with the activity is restricted by the capabilities a
 There is only one plugin-specific activity setting, which is found under the _Advanced_ heading:
 1. **Allow comments** - If _Yes_ then comments are allowed. However, note a user's ability to add a comment is dependent on them having the mod/wavefront:addcomment capability.
 
-**Note:** older versions of the plugin also have a 'Make public' setting, which we inherited from the Lightbox Gallery plugin. This has been removed due to security concerns.
+**Note:** older versions of the plugin also had a second 'Make public' setting, which was inherited from the Lightbox Gallery plugin. This has been removed due to security concerns.
 
 ![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/07/activity_settings.jpg)
 
