@@ -39,11 +39,12 @@ Configuring a Wavefront activity is a two stage process:
 Note: a user's interaction with the activity is restricted by the capabilities assigned to their role.
 
 ## Configuring a Wavefront Gallery
-There are two plugin-specific activity settings, both of which are self explanatory and found under the _Advanced_ heading:
+There is only one plugin-specific activity setting, which is found under the _Advanced_ heading:
 1. **Allow comments** - If _Yes_ then comments are allowed. However, note a user's ability to add a comment is dependent on them having the mod/wavefront:addcomment capability.
-2. **Make public** - If _Yes_ then the gallery is visible to site visitors without them having to log in to Moodle.
 
-![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/03/activity_settings.jpg)
+**Note:** older versions of the plugin also have a 'Make public' setting, which we inherited from the Lightbox Gallery plugin. This has been removed due to security concerns.
+
+![Screen grab showing activity specific settings](https://ianwild.co.uk/wp-content/uploads/2022/07/activity_settings.jpg)
 
 ### Activity completion
 If comments are enabled, you can specify the number of comments a student must add in order for this activity to be considered complete:
